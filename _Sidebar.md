@@ -2,7 +2,18 @@
 ## **Bienvenidos**
 
 ___
-# Proyecto Oaxaqueando
+# Proyecto Conectando
 
 ## [Productos DRS Inicio ](https://github.com/Christopherg2/Oaxaqueando/wiki/Producto-DRS-Inicio)
 ## [Portada ](https://github.com/SistemasTecTlaxiaco/Conectando/wiki/Portada)
+##[Indice]
+##[Lista de Figuras]
+##[Participantes del proyecto]
+##[Catalogo de requisitos del sistema]
+##[Objetivo del sistema]
+##[Requisitos de alamcenamiento de infromacion]
+##[Requsitos funcionales]
+##[Diagrama de Casos de uso]
+##[Casos de uso del sistema]
+##[Requisitos no funcionales]
+
