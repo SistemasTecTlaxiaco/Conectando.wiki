@@ -8,7 +8,7 @@ ___
 ## [Portada ](https://github.com/SistemasTecTlaxiaco/Conectando/wiki/Portada)
 ##[Indice]()
 ##[Lista de Figuras]()
-##[Participantes del proyecto]()
+##[Participantes del proyecto](https://github.com/SistemasTecTlaxiaco/Conectando/wiki/Participantes-de-proyecto)
 ##[Catalogo de requisitos del sistema]()
 ##[Objetivo del sistema]()
 ##[Requisitos de alamcenamiento de infromacion]()
