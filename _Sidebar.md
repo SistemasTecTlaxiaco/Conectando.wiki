@@ -10,7 +10,7 @@ ___
 ## [Lista de Figuras]()
 ## [Participantes del proyecto](https://github.com/SistemasTecTlaxiaco/Conectando/wiki/Participantes-de-proyecto)
 ## [Catalogo de requisitos del sistema]()
-## [Objetivo del sistema]()
+## [Objetivo del sistema](https://github.com/SistemasTecTlaxiaco/Conectando/wiki/Objetivos-del-sistema)
 ## [Requisitos de alamcenamiento de infromacion]()
 ## [Requsitos funcionales]()
 ## [Diagrama de Casos de uso]()
