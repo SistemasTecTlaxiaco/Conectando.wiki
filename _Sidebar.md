@@ -13,7 +13,7 @@ ___
 ## [Objetivo del sistema](https://github.com/SistemasTecTlaxiaco/Conectando/wiki/Objetivos-del-sistema)
 ## [Requisitos de alamcenamiento de infromacion](https://github.com/SistemasTecTlaxiaco/Conectando/wiki/Requisitos-de-almacenamiento-de-informacion)
 ## [Requsitos funcionales]()
-## [Diagrama de Casos de uso]()
+## [Diagrama de Casos de uso](https://github.com/SistemasTecTlaxiaco/Conectando/wiki/Diagrama-de-casos-de-uso)
 ## [Casos de uso del sistema]()
 ## [Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/Conectando/wiki/Requisitos-No-funcionales)
 
