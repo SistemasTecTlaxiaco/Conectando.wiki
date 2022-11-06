@@ -15,5 +15,5 @@ ___
 ## [Requsitos funcionales]()
 ## [Diagrama de Casos de uso]()
 ## [Casos de uso del sistema]()
-## [Requisitos no funcionales]()
+## [Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/Conectando/wiki/Requisitos-No-funcionales)
 
