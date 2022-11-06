@@ -11,7 +11,7 @@ ___
 ## [Participantes del proyecto](https://github.com/SistemasTecTlaxiaco/Conectando/wiki/Participantes-de-proyecto)
 ## [Catalogo de requisitos del sistema]()
 ## [Objetivo del sistema](https://github.com/SistemasTecTlaxiaco/Conectando/wiki/Objetivos-del-sistema)
-## [Requisitos de alamcenamiento de infromacion]()
+## [Requisitos de alamcenamiento de infromacion](https://github.com/SistemasTecTlaxiaco/Conectando/wiki/Requisitos-de-almacenamiento-de-informacion)
 ## [Requsitos funcionales]()
 ## [Diagrama de Casos de uso]()
 ## [Casos de uso del sistema]()
