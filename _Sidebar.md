@@ -6,6 +6,7 @@ ___
 
 
 ## [Portada ](https://github.com/SistemasTecTlaxiaco/Conectando/wiki/Portada)
+## [Lista de Cambios ](https://github.com/SistemasTecTlaxiaco/Conectando/wiki/Lista-de-Cambios)
 ## [Indice](https://github.com/SistemasTecTlaxiaco/Conectando/wiki/Indice)
 ## [Lista de Figuras]()
 ## [Participantes del proyecto](https://github.com/SistemasTecTlaxiaco/Conectando/wiki/Participantes-de-proyecto)
