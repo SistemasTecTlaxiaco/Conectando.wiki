@@ -17,4 +17,5 @@ ___
 ## [Diagrama de Casos de uso](https://github.com/SistemasTecTlaxiaco/Conectando/wiki/Diagrama-de-casos-de-uso)
 ## [Casos de uso del sistema](https://github.com/SistemasTecTlaxiaco/Conectando/wiki/Casos-de-Uso-del-Sistema)
 ## [Requisitos no funcionales](https://github.com/SistemasTecTlaxiaco/Conectando/wiki/Requisitos-No-funcionales)
+## [Matriz de Rastreabilidad ](https://github.com/SistemasTecTlaxiaco/Conectando/wiki/Matriz-de-Rastreabilidad-Objetivos-Requisitos)
 
